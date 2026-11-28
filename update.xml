@@ -6,12 +6,12 @@
         <element>pkg_devartgallery</element>
         <type>package</type>
         <client>site</client>
-        <version>1.2.9</version>
+        <version>1.3.0</version>
         <infourl title="DevArt Gallery">https://github.com/devartgr/joomla-devart-gallery</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-gallery/releases/download/v1.2.9/pkg_devartgallery_v1.2.9.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-gallery/releases/download/v1.3.0/pkg_devartgallery_v1.3.0.zip</downloadurl>
         </downloads>
-        <sha256>0a265013de47ad88c131656843b417ab5711d62b5dd7538323859b2f4816440e</sha256>
+        <sha256>71bab0156a067d54a0c3f9456d0d0a6faef7ba58a11242310d4497bed847ca4a</sha256>
         <tags>
             <tag>stable</tag>
         </tags>

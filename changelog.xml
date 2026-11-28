@@ -1,7 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <changelogs>
 
+    
     <changelog>
+        <element>pkg_devartgallery</element>
+        <type>package</type>
+        <version>1.3.0</version>
+        <addition>
+            <item>Admin submenus: Categories and Tags (flat gallery taxonomy).</item>
+            <item>Assign one category and multiple gallery-level tags from Manage Photos Settings.</item>
+            <item>All Galleries menu and module Galleries layout: filter by category and ANY selected tags (AND).</item>
+            <item>New admin header images for Galleries, Categories, Tags, Index, and Tools.</item>
+            <item>Categories list with soft Trash / Delete from Trash.</item>
+            <item>Tags list matching Documents Tags (search/status filters and standard toolbar).</item>
+        </addition>
+        <fix>
+            <item>Missing galleries return HTTP 404; wrong SEF slug 301 to canonical id-alias; extra SEF segments 404; title/meta/canonical set.</item>
+            <item>Dedicated gallery menu stays on bare menu route; nested dedicated id-alias routes do not 301-loop; SEF suffix ignored in slug compares.</item>
+            <item>Gallery title/meta use menu overrides only for dedicated single-gallery menus.</item>
+            <item>Lightbox focuses Close button (not backdrop); Tab works with fixed-position controls; focus kept on Prev/Next across images.</item>
+            <item>Lightbox Text::script loads com_devartgallery site language for module and shortcode pages.</item>
+            <item>Incomplete-thumb onAfterRespond cleans only mod_devartgallery/com_devartgallery cache groups.</item>
+            <item>Managed gallery delete also removes gallery_tags mappings.</item>
+            <item>Upload reports selected/uploaded counts and grouped skip reasons (Manage Photos and New Gallery).</item>
+            <item>Frontend thumb create budget counts hard failures; unwritable trees short-circuit; page-cache exclusion only for pending/lock-busy.</item>
+            <item>Gallery tag mapping replace uses a DB transaction; taxonomy failure after settings shows a warning.</item>
+            <item>Save Gallery Settings button is green (btn-success) for visibility.</item>
+            <item>Composite indexes on images and gallery index; resolver uses type IN (active, legacy); dedicated-menu routes memoized per request.</item>
+            <item>Folder path safety allows Unicode letters/marks/numbers and apostrophe.</item>
+            <item>Lightbox labels translatable; focus trap; touch swipe; prev/next preload.</item>
+            <item>Original and cover image URLs include a size+mtime v= token; module layouts no longer append a second version query.</item>
+            <item>Frontend cache clean once per request after upload, scan, image text, cover, publish, taxonomy, and index rebuild (local groups only; CDN not purged).</item>
+            <item>Manage Photos notice when a managed folder has image files but zero database rows.</item>
+            <item>Categories/Tags ACL uses core.create/edit/edit.state/delete without core.manage bypass; toolbars and Status field follow the same rules.</item>
+            <item>Removed unused DisplayController::deleteSelected; galleries delete uses galleries.deleteSelected with core.delete.</item>
+            <item>Removed unreachable gallery.*/photo.* access.xml sections; checks use core.* and configurable devartgallery.* only. Index rebuild requires devartgallery.rebuild.</item>
+            <item>Manage Photos Settings gallery tags use Joomla fancy-select (Choices.js) like Articles.</item>
+            <item>Category/Tag edit views load Categories/Tags models via DisplayController (opening a saved item no longer fatals on getItem on null).</item>
+            <item>Category/Tag New/Edit Save &amp; Close loads Joomla form validator (toolbar save no longer throws on document.formvalidator).</item>
+            <item>Frontend and module no longer run taxonomy schema DDL on every request; installer migrations are idempotent.</item>
+            <item>Managed (active) galleries fall back to folder scan only when they have no image rows at all; unpublished-only galleries stay empty.</item>
+            <item>Photo delete removes only matching image thumbnails; thumb setting changes no longer clear the whole gallery thumb tree.</item>
+            <item>Incomplete thumb responses exclude System - Page Cache and clean related module/view cache groups.</item>
+            <item>Category/Tag Access field hidden (no frontend effect); stored access values preserved on edit.</item>
+            <item>Admin headers load CSS from the component path (Article Tools pattern) so every submenu shares the same centered, non-stretched banner.</item>
+            <item>Administrator error toasts no longer surface raw exception text (paths/SQL); unexpected failures are logged and replaced with translated fallbacks.</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Also smoke-tested on Joomla 7.0.0-alpha1-dev; official support remains Joomla 6+ only.</item>
+            <item>Package version remains 1.3.0 through pre-release hardening.</item>
+            <item>Release artifact SHA-256: 71bab0156a067d54a0c3f9456d0d0a6faef7ba58a11242310d4497bed847ca4a.</item>
+            <item>Local cache groups cleaned after frontend-affecting admin mutations; CDN purge not included.</item>
+            <item>Accepted limit: deleting all imported photos can make never-imported folder files visible on the frontend again.</item>
+            <item>Nested Route under All Galleries listing remains avoided; see docs/route-inventory.md.</item>
+            <item>Empty category/tag filters mean all galleries (default).</item>
+            <item>Image-level tags remain backlog; nested categories are out of scope.</item>
+        </note>
+    </changelog>
+<changelog>
         <element>pkg_devartgallery</element>
         <type>package</type>
         <version>1.2.9</version>

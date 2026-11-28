@@ -4,7 +4,7 @@ Professional image gallery package for Joomla 6, designed for editorial, news, m
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.2.9-orange)
+![Release](https://img.shields.io/badge/Version-1.3.0-orange)
 ![License](https://img.shields.io/badge/License-GPLv3-red)
 
 ---
@@ -15,9 +15,24 @@ DevArt Gallery is a modern Joomla 6 gallery package for stable image gallery man
 
 It is designed for editorial, magazine, newspaper, portal, and high-traffic Joomla websites that need a clean, secure, reliable, and migration-friendly gallery workflow without unnecessary frontend bloat.
 
-Version **1.2.9** improves Manage Photos paging/UX and adds optional gallery cover photos for folder catalogs.
+Version **1.3.0** adds flat Categories and Tags, stronger ACL and SEO/routing, clearer upload feedback, safer admin errors, and cache/performance hardening.
 
-Built specifically for Joomla 6 and PHP 8.3+.
+Built specifically for Joomla 6 and PHP 8.3+. Also smoke-tested on Joomla 7.0.0-alpha1-dev; official support remains Joomla 6+ only.
+
+---
+
+## What's New in 1.3.0
+
+- Flat gallery **Categories** and **Tags** (admin CRUD, Manage Photos assignment, All Galleries / module filters)
+- Stronger **ACL** for Categories/Tags mutations (no `core.manage` bypass)
+- SEO / routing: native HTTP 404, canonical slug 301, dedicated menu bare routes, lightbox accessibility
+- Upload reports selected/uploaded counts and grouped skip reasons
+- Cache correctness: versioned `?v=` URLs; incomplete-thumb exclusion without wiping unrelated cache groups
+- Performance indexes and safer thumbnail / gallery-tag mapping behaviour
+- Safer administrator error toasts (no raw filesystem/SQL paths)
+- Fifteen packaged locales (en-GB curated; el-GR curated; others English-fallback parity)
+
+Image-level tags (per photo) remain backlog.
 
 ---
 
@@ -27,8 +42,6 @@ Built specifically for Joomla 6 and PHP 8.3+.
 - Admin photos-per-page default is owned by Gallery Options (default 50; no longer follows Global `list_limit`)
 - Gallery cover photo: choose a photo, or keep the default folder icon (All Galleries + module Galleries layout)
 - Save text / cover no longer redirect to the component dashboard
-
-Image tags remain planned for a future release.
 
 ---
 
