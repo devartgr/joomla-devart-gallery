@@ -4,7 +4,7 @@ Professional image gallery package for Joomla 6, designed for editorial, news, m
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.3.0-orange)
+![Release](https://img.shields.io/badge/Version-1.3.1-orange)
 ![License](https://img.shields.io/badge/License-GPLv3-red)
 
 ---
@@ -15,9 +15,21 @@ DevArt Gallery is a modern Joomla 6 gallery package for stable image gallery man
 
 It is designed for editorial, magazine, newspaper, portal, and high-traffic Joomla websites that need a clean, secure, reliable, and migration-friendly gallery workflow without unnecessary frontend bloat.
 
-Version **1.3.0** adds flat Categories and Tags, stronger ACL and SEO/routing, clearer upload feedback, safer admin errors, and cache/performance hardening.
+Version **1.3.1** adds an optional thin DevArt Rating host on managed gallery detail pages (requires Rating 1.0.38+; `enable_gallery` default Off).
 
 Built specifically for Joomla 6 and PHP 8.3+. Also smoke-tested on Joomla 7.0.0-alpha1-dev; official support remains Joomla 6+ only.
+
+---
+
+## What's New in 1.3.1
+
+- Thin Rating host plugin `plg_content_devartgalleryrating` on gallery detail (`com_devartgallery.item`)
+- Site `RatingHostHelper` dispatches `onContentAfterDisplay` for managed galleries only (`id > 0`)
+- Panel gated by Rating Settings **Enable Gallery** (default Off); soft-fail if Rating is missing
+- Managed gallery delete notifies Rating `purgeForItem`
+- Installer enables the host on first install only (preserves enabled state on update)
+
+Requires `com_devartrating` **1.0.38+**. Legacy path-only galleries (`id` 0) are not rateable. Stars do not appear on All Galleries, modules, or `{gallery}` shortcodes.
 
 ---
 

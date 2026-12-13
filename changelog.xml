@@ -1,7 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <changelogs>
 
-    
+    <changelog>
+        <element>pkg_devartgallery</element>
+        <type>package</type>
+        <version>1.3.1</version>
+        <addition>
+            <item>Thin Rating host plugin plg_content_devartgalleryrating for gallery detail (context com_devartgallery.item).</item>
+            <item>Site RatingHostHelper dispatches onContentAfterDisplay on managed gallery detail only (id &gt; 0).</item>
+        </addition>
+        <fix>
+            <item>Panel gated by Rating Settings enable_gallery; soft-fail when com_devartrating is absent.</item>
+            <item>Managed gallery delete notifies Rating purgeForItem via onContentAfterDelete.</item>
+            <item>Installer enables the Rating host on first install only and prefers early ordering before Comments-like plugins.</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Rating panel requires com_devartrating 1.0.38+ with enable_gallery On (Rating owns that flag; default Off).</item>
+            <item>Legacy path-only galleries (id 0) are not rateable.</item>
+            <item>Install or update with the package ZIP; all extensions update together through pkg_devartgallery.</item>
+            <item>Local build artifact SHA-256: dbf259582842b8c2d9913da44c56b25c448ea2633e771328644b656265231063.</item>
+        </note>
+    </changelog>
+
     <changelog>
         <element>pkg_devartgallery</element>
         <type>package</type>
