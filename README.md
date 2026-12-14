@@ -1,4 +1,4 @@
-# DevArt Gallery for Joomla
+# DevArt Gallery
 
 Professional image gallery package for Joomla 6, designed for editorial, news, magazine, and high-performance websites.
 
@@ -452,3 +452,8 @@ Always test on a staging environment before using in production.
 ## License
 
 GNU General Public License version 3 or later
+
+## Trademark
+
+DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+Joomla! is a registered trademark of Open Source Matters, Inc.
