@@ -4,8 +4,8 @@ Professional image gallery package for Joomla 6, designed for editorial, news, m
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.3.1-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-1.3.2-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -15,9 +15,18 @@ DevArt Gallery is a modern Joomla 6 gallery package for stable image gallery man
 
 It is designed for editorial, magazine, newspaper, portal, and high-traffic Joomla websites that need a clean, secure, reliable, and migration-friendly gallery workflow without unnecessary frontend bloat.
 
-Version **1.3.1** adds an optional thin DevArt Rating host on managed gallery detail pages (requires Rating 1.0.38+; `enable_gallery` default Off).
+Version **1.3.2** relicenses first-party code to GPL-3.0-or-later, updates GitHub URLs after the `devart-gallery` rename, and adds dashboard hubs for GitHub, JED, and Demo.
 
 Built specifically for Joomla 6 and PHP 8.3+. Also smoke-tested on Joomla 7.0.0-alpha1-dev; official support remains Joomla 6+ only.
+
+---
+
+## What's New in 1.3.2
+
+- First-party code licensed under GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP
+- GitHub repository renamed to `devart-gallery`; update/info/changelog URLs updated
+- Administrator dashboard external hubs: GitHub, JED, and Demo, plus support note
 
 ---
 
@@ -314,7 +323,7 @@ All extensions update together through `pkg_devartgallery`.
 
 ## Installation
 
-1. Download `pkg_devartgallery_v1.2.9.zip` from [GitHub Releases](https://github.com/devartgr/joomla-devart-gallery/releases/tag/v1.2.9)
+1. Download `pkg_devartgallery_v1.3.2.zip` from [GitHub Releases](https://github.com/devartgr/devart-gallery/releases/tag/v1.3.2)
 2. Go to `System → Install → Extensions`
 3. Upload the package ZIP
 4. Open `Components → DevArt Gallery`
@@ -334,14 +343,14 @@ Update identity:
 
 Update metadata:
 
-- Update XML: https://raw.githubusercontent.com/devartgr/joomla-devart-gallery/main/update.xml
-- Changelog: https://raw.githubusercontent.com/devartgr/joomla-devart-gallery/main/changelog.xml
+- Update XML: https://raw.githubusercontent.com/devartgr/devart-gallery/main/update.xml
+- Changelog: https://raw.githubusercontent.com/devartgr/devart-gallery/main/changelog.xml
 
 Once installed, later updates appear under:
 
 `System → Update → Extensions`
 
-Existing sites on 1.1.x / 1.2.x should update through Joomla Update to **1.2.9**. After update, open Tools → Settings, run Prewarm thumbnails once, then Cleanup (or leave the weekly Scheduled Task enabled).
+Existing sites should update through Joomla Update to **1.3.2**. After major thumbnail-related upgrades, open Tools → Settings, run Prewarm thumbnails once, then Cleanup (or leave the weekly Scheduled Task enabled).
 
 ---
 
@@ -409,13 +418,13 @@ Not supported:
 
 ## Current Version
 
-**1.2.9**
+**1.3.2**
 
-Release: https://github.com/devartgr/joomla-devart-gallery/releases/tag/v1.2.9
+Release: https://github.com/devartgr/devart-gallery/releases/tag/v1.3.2
 
 Package SHA-256:
 
-`0a265013de47ad88c131656843b417ab5711d62b5dd7538323859b2f4816440e`
+`90481842194d6f627d90e722f4e49051415da7aa501ad6674c296da20846d19e`
 
 ---
 
@@ -424,7 +433,7 @@ Package SHA-256:
 Kostas Stathopoulos — DevArt  
 https://devart.gr
 
-Repository: https://github.com/devartgr/joomla-devart-gallery
+Repository: https://github.com/devartgr/devart-gallery
 
 ---
 
