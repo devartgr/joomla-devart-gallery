@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <changelogs>
+    <changelog>
+        <element>pkg_devartgallery</element>
+        <type>package</type>
+        <version>1.3.2</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository renamed to devart-gallery; update/info/changelog URLs updated</item>
+            <item>Dashboard external hubs: GitHub, JED, and Demo with support note</item>
+        </change>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartgallery package only</item>
+            <item>GitHub repository: https://github.com/devartgr/devart-gallery</item>
+            <item>Local build artifact SHA-256: 90481842194d6f627d90e722f4e49051415da7aa501ad6674c296da20846d19e.</item>
+        </note>
+    </changelog>
+
 
     <changelog>
         <element>pkg_devartgallery</element>
