@@ -6,12 +6,12 @@
         <element>pkg_devartgallery</element>
         <type>package</type>
         <client>site</client>
-        <version>1.3.3</version>
+        <version>1.3.4</version>
         <infourl title="DevArt Gallery">https://github.com/devartgr/devart-gallery</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-gallery/releases/download/v1.3.3/pkg_devartgallery_v1.3.3.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-gallery/releases/download/v1.3.4/pkg_devartgallery_v1.3.4.zip</downloadurl>
         </downloads>
-        <sha256>c22672c5c865015f1fea5c45a4f9c8b2fc01897d94f68c7b3dcb696a2ba85229</sha256>
+        <sha256>3aa9ef433738034fdc6dfb53080eadbc363a9b2c3e9d3265e843dd60da7fa5ad</sha256>
         <tags>
             <tag>stable</tag>
         </tags>

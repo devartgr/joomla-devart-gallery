@@ -4,7 +4,7 @@ Professional image gallery package for Joomla 6, designed for editorial, news, m
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.3.3-orange)
+![Release](https://img.shields.io/badge/Version-1.3.4-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -15,9 +15,17 @@ DevArt Gallery is a modern Joomla 6 gallery package for stable image gallery man
 
 It is designed for editorial, magazine, newspaper, portal, and high-traffic Joomla websites that need a clean, secure, reliable, and migration-friendly gallery workflow without unnecessary frontend bloat.
 
-Version **1.3.3** hardens public request handling against array query values, modernizes database query construction with `createQuery()`, and fixes string `whereIn` binds in gallery path resolution.
+Version **1.3.4** fixes fresh-install schema migration warnings by loading schema helpers before migrate when the component namespace is not autoloaded yet.
 
 Built specifically for Joomla 6 and PHP 8.3+. Also smoke-tested on Joomla 7.0.0-alpha1-dev; official support remains Joomla 6+ only.
+
+---
+
+## What's New in 1.3.4
+
+- Fresh install schema migration loads `GallerySchemaHelper`, `IndexSchemaHelper`, and `TaxonomySchemaHelper` via `require_once` before use
+- Removes class-not-found / schema migration failed warnings on clean install
+- `preflight()` still does not preload schema helpers, so updates keep the new helper definitions for the request
 
 ---
 
@@ -333,7 +341,7 @@ All extensions update together through `pkg_devartgallery`.
 
 ## Installation
 
-1. Download `pkg_devartgallery_v1.3.3.zip` from [GitHub Releases](https://github.com/devartgr/devart-gallery/releases/tag/v1.3.3)
+1. Download `pkg_devartgallery_v1.3.4.zip` from [GitHub Releases](https://github.com/devartgr/devart-gallery/releases/tag/v1.3.4)
 2. Go to `System → Install → Extensions`
 3. Upload the package ZIP
 4. Open `Components → DevArt Gallery`
@@ -360,7 +368,7 @@ Once installed, later updates appear under:
 
 `System → Update → Extensions`
 
-Existing sites should update through Joomla Update to **1.3.3**. After major thumbnail-related upgrades, open Tools → Settings, run Prewarm thumbnails once, then Cleanup (or leave the weekly Scheduled Task enabled).
+Existing sites should update through Joomla Update to **1.3.4**. After major thumbnail-related upgrades, open Tools → Settings, run Prewarm thumbnails once, then Cleanup (or leave the weekly Scheduled Task enabled).
 
 ---
 
@@ -428,13 +436,13 @@ Not supported:
 
 ## Current Version
 
-**1.3.3**
+**1.3.4**
 
-Release: https://github.com/devartgr/devart-gallery/releases/tag/v1.3.3
+Release: https://github.com/devartgr/devart-gallery/releases/tag/v1.3.4
 
 Package SHA-256:
 
-`c22672c5c865015f1fea5c45a4f9c8b2fc01897d94f68c7b3dcb696a2ba85229`
+`3aa9ef433738034fdc6dfb53080eadbc363a9b2c3e9d3265e843dd60da7fa5ad`
 
 ---
 

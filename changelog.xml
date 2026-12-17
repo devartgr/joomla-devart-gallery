@@ -3,6 +3,22 @@
     <changelog>
         <element>pkg_devartgallery</element>
         <type>package</type>
+        <version>1.3.4</version>
+        <fix>
+            <item>Fresh install schema migration loads GallerySchemaHelper / IndexSchemaHelper / TaxonomySchemaHelper via require_once before use, so class-not-found warnings no longer appear when the component namespace is not autoloaded yet.</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3.0+</item>
+            <item>Install or update with the package ZIP; all extensions update together through pkg_devartgallery.</item>
+            <item>preflight() still does not load schema helpers, so updates keep the new helper definitions for the request.</item>
+            <item>Package SHA-256: 3aa9ef433738034fdc6dfb53080eadbc363a9b2c3e9d3265e843dd60da7fa5ad.</item>
+        </note>
+    </changelog>
+
+
+    <changelog>
+        <element>pkg_devartgallery</element>
+        <type>package</type>
         <version>1.3.3</version>
         <fix>
             <item>All Galleries list ignores array start / limitstart query values instead of returning HTTP 500 (GL-01).</item>
@@ -35,7 +51,7 @@
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartgallery package only</item>
             <item>GitHub repository: https://github.com/devartgr/devart-gallery</item>
-            <item>Local build artifact SHA-256: 90481842194d6f627d90e722f4e49051415da7aa501ad6674c296da20846d19e.</item>
+            <item>Local build artifact SHA-256: 3aa9ef433738034fdc6dfb53080eadbc363a9b2c3e9d3265e843dd60da7fa5ad.</item>
         </note>
     </changelog>
 
@@ -58,7 +74,7 @@
             <item>Rating panel requires com_devartrating 1.0.38+ with enable_gallery On (Rating owns that flag; default Off).</item>
             <item>Legacy path-only galleries (id 0) are not rateable.</item>
             <item>Install or update with the package ZIP; all extensions update together through pkg_devartgallery.</item>
-            <item>Local build artifact SHA-256: dbf259582842b8c2d9913da44c56b25c448ea2633e771328644b656265231063.</item>
+            <item>Local build artifact SHA-256: 3aa9ef433738034fdc6dfb53080eadbc363a9b2c3e9d3265e843dd60da7fa5ad.</item>
         </note>
     </changelog>
 
