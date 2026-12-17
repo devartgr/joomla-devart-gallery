@@ -1,10 +1,10 @@
-# DevArt Gallery
+# DevArt Gallery for Joomla
 
 Professional image gallery package for Joomla 6, designed for editorial, news, magazine, and high-performance websites.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.3.2-orange)
+![Release](https://img.shields.io/badge/Version-1.3.3-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -15,9 +15,19 @@ DevArt Gallery is a modern Joomla 6 gallery package for stable image gallery man
 
 It is designed for editorial, magazine, newspaper, portal, and high-traffic Joomla websites that need a clean, secure, reliable, and migration-friendly gallery workflow without unnecessary frontend bloat.
 
-Version **1.3.2** relicenses first-party code to GPL-3.0-or-later, updates GitHub URLs after the `devart-gallery` rename, and adds dashboard hubs for GitHub, JED, and Demo.
+Version **1.3.3** hardens public request handling against array query values, modernizes database query construction with `createQuery()`, and fixes string `whereIn` binds in gallery path resolution.
 
 Built specifically for Joomla 6 and PHP 8.3+. Also smoke-tested on Joomla 7.0.0-alpha1-dev; official support remains Joomla 6+ only.
+
+---
+
+## What's New in 1.3.3
+
+- All Galleries ignores array `start` / `limitstart` query values instead of HTTP 500 (GL-01)
+- Single gallery ignores array `id` and falls back to the menu gallery id instead of HTTP 500 (GL-02)
+- `GalleryResolver` path/`type` `whereIn()` binds use `ParameterType::STRING` (P2)
+- Database queries use `createQuery()` instead of deprecated `getQuery(true)` (GL-03)
+- Site `InputHelper::intOrZero()` with PHPUnit coverage for scalar request normalization
 
 ---
 
@@ -323,7 +333,7 @@ All extensions update together through `pkg_devartgallery`.
 
 ## Installation
 
-1. Download `pkg_devartgallery_v1.3.2.zip` from [GitHub Releases](https://github.com/devartgr/devart-gallery/releases/tag/v1.3.2)
+1. Download `pkg_devartgallery_v1.3.3.zip` from [GitHub Releases](https://github.com/devartgr/devart-gallery/releases/tag/v1.3.3)
 2. Go to `System → Install → Extensions`
 3. Upload the package ZIP
 4. Open `Components → DevArt Gallery`
@@ -350,7 +360,7 @@ Once installed, later updates appear under:
 
 `System → Update → Extensions`
 
-Existing sites should update through Joomla Update to **1.3.2**. After major thumbnail-related upgrades, open Tools → Settings, run Prewarm thumbnails once, then Cleanup (or leave the weekly Scheduled Task enabled).
+Existing sites should update through Joomla Update to **1.3.3**. After major thumbnail-related upgrades, open Tools → Settings, run Prewarm thumbnails once, then Cleanup (or leave the weekly Scheduled Task enabled).
 
 ---
 
@@ -418,13 +428,13 @@ Not supported:
 
 ## Current Version
 
-**1.3.2**
+**1.3.3**
 
-Release: https://github.com/devartgr/devart-gallery/releases/tag/v1.3.2
+Release: https://github.com/devartgr/devart-gallery/releases/tag/v1.3.3
 
 Package SHA-256:
 
-`90481842194d6f627d90e722f4e49051415da7aa501ad6674c296da20846d19e`
+`c22672c5c865015f1fea5c45a4f9c8b2fc01897d94f68c7b3dcb696a2ba85229`
 
 ---
 
@@ -452,8 +462,3 @@ Always test on a staging environment before using in production.
 ## License
 
 GNU General Public License version 3 or later
-
-## Trademark
-
-DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
-Joomla! is a registered trademark of Open Source Matters, Inc.
